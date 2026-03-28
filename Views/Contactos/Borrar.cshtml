@@ -1,0 +1,39 @@
+@model ProyectoEjemploMVC.Models.Contacto
+@{
+    ViewData["Title"] = "Eliminar Contacto";
+}
+
+<h1 class="text-center">Eliminar contacto</h1>
+<h3 class="text-center text-danger">¿Estas seguro que quieres eliminar este contacto?</h3>
+<hr />
+
+<dl class="row">
+    <dt class="col-sm-3">Nombre</dt>
+    <dd class="col-sm-9">@Model.Nombre</dd>
+
+    <dt class="col-sm-3">Correo</dt>
+    <dd class="col-sm-9">@Model.Correo</dd>
+
+    <dt class="col-sm-3">Teléfono</dt>
+    <dd class="col-sm-9">@Model.Telefono</dd>
+
+    <dt class="col-sm-3">Dirección</dt>
+    <dd class="col-sm-9">@Model.Direccion</dd>
+
+    <div class="mt-3">
+    
+    <form asp-action="Borrar" method="POST">
+        <input type="hidden" asp-for="Id" />
+        <button type="submit" class="btn btn-danger">Borrar</button>
+        <a asp-action="Index" class="btn btn-secondary">Volver</a>
+    </form>
+
+
+
+    
+
+
+    
+    </div>
+
+</dl>

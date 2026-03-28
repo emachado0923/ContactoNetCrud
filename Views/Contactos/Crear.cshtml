@@ -1,0 +1,40 @@
+@model ProyectoEjemploMVC.Models.Contacto
+@{
+    ViewData["Title"] = "Nuevo Contacto";
+}
+
+<h1 class="text-center">Nuevo Contacto</h1>
+<hr />
+
+<form asp-action="Crear" method="POST">
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+    <div class="mb-3">
+        <label asp-for="Nombre" class="form-label">Nombre</label>
+        <input asp-for="Nombre"  class="form-control" placeholder="Ingresa Nombre" />
+        <span asp-validation-for="Nombre" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Correo" class="form-label">Correo</label>
+        <input asp-for="Correo"  class="form-control" placeholder="Ingresa Correo" />
+        <span asp-validation-for="Correo" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Telefono" class="form-label">Telefono</label>
+        <input asp-for="Telefono"  class="form-control" placeholder="Ingresa Teléfono" />
+        <span asp-validation-for="Telefono" class="text-danger"></span>
+    </div>
+   
+    <div class="mb-3">
+        <label asp-for="Direccion" class="form-label">Direccion</label>
+        <input asp-for="Direccion"  class="form-control" placeholder="Ingresa Dirección" />
+        <span asp-validation-for="Direccion" class="text-danger"></span>
+    </div>  
+    <button type="submit" class="btn btn-primary">Guardar</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+</form> 
+
+
+   
